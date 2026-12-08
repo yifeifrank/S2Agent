@@ -22,4 +22,4 @@ The results describe a particular game, set of prompts and model versions. Human
 
 **Task, role and mode** · Behavioral experiment · Synthetic participant · Automation of model choices under a researcher-defined protocol.
 
-**Reading coverage** · The journal article’s main text was consulted, and the game design and central comparisons were cross-checked against the earlier full discussion paper and its exhibits.
+**Reading coverage** · The journal article’s main text was consulted, and the game design and central comparisons were cross-checked against the earlier [Max Planck discussion paper](https://www.econ.mpg.de/346272/2024_01online.pdf) and its exhibits.

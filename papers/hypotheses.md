@@ -10,7 +10,7 @@ A Generator proposes and revises hypotheses in response to an Experimenter that 
 
 ## Findings
 
-ExperiGen achieved the highest accuracy in 9 of 10 HypoBench task–split combinations and produced 2–4 times as many significant hypotheses as the hypothesis-generation baselines (§§4.1–4.2, Table 1). Five faculty members each reviewed five hypotheses from a pool of ten randomly sampled Change My View hypotheses. Of the 25 assessments, 88% rated the hypothesis moderately or strongly novel (§4.2, Fig. 3, Appendix §7). In a 50/50 traffic-randomized website test, a challenger implementing a centered form with a soft shadow received 15.1k sign-ups versus 3.4k for control, a reported 344% uplift (p < 10⁻⁶; §4.3). [Source](https://arxiv.org/pdf/2602.07983v1)
+ExperiGen achieved the highest accuracy in 9 of 10 HypoBench task–split combinations and produced 2–4 times as many significant hypotheses as the hypothesis-generation baselines (§4.1, Table 1; §4.2, Appendix Table 7). Five faculty members each reviewed five hypotheses from a pool of ten randomly sampled Change My View hypotheses. Of the 25 assessments, 88% rated the hypothesis moderately or strongly novel (§4.2, Fig. 3, Appendix §7). In a 50/50 traffic-randomized website test, a challenger implementing a centered form with a soft shadow received 15.1k sign-ups versus 3.4k for control, a reported 344% uplift (p < 10⁻⁶; §4.3). [Source](https://arxiv.org/pdf/2602.07983v1)
 
 ## Interpretation and coverage
 

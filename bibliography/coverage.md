@@ -1,5 +1,7 @@
 # Historical search coverage
 
+The initial release contains **452 bibliographic records, 324 retrieved full texts with source links and checksums, and 27 full-paper briefs**. The records include a small number of methodological companions. The original sample paper is outside these counts.
+
 The launch search on 8 December 2026 asked where AI agents carry out or assist a concrete social-science research task. It looked back across earlier publications and preprints. The collection includes adaptive interviewers predating recent language-model agents, agent-based simulations, human–agent experiments and research assistants for measurement, qualitative coding and computational reproduction. Some older methods and evaluation papers remain candidates for a scope decision.
 
 | Discovery route | What was examined |
@@ -11,6 +13,6 @@ The launch search on 8 December 2026 asked where AI agents carry out or assist a
 
 A final search targeted first postings from 15 November through 8 December 2026. Four OpenAlex queries returned 373 records including overlaps, and four failed. Date-restricted web searches supplemented that pass. It identified 26 additional candidates with first-posting dates checked against arXiv, ranging from 15 November to 5 December. These include methodological work on the limits of synthetic respondents as well as studies that deploy agents.
 
-Records were reconciled using arXiv identifiers, DOI links and matching titles. Publication and preprint aliases with substantially different titles can still require a manual check. The source column can identify a curated list or search query, or the primary paper returned by a search. A catalog entry records discovery. A linked paper brief identifies the version actually read and the evidence the reader could check.
+Records were reconciled using arXiv identifiers, DOI links and matching titles. Publication and preprint aliases with substantially different titles can still require a manual check. The source column can identify a curated list or search query, or the primary paper returned by a search. The [full-text index](full-text.tsv) lists public source links for works for which paper bytes were recovered. Each row includes a SHA-256 checksum of the retrieved version. The [BibTeX download](bibliography.bib) includes title and URL for each candidate, with authors and publication year where verified. A catalog entry records discovery. A linked paper brief identifies the version actually read and the evidence the reader could check.
 
 **Coverage limits.** Database ranking, first-page limits, uneven indexing, and the emphasis on English-language sources favor visible papers and well-documented simulation projects. Several OpenAlex requests and direct arXiv API requests failed during the run. Author-site and individual manuscript retrieval recovered some full texts. Citation searches around selected seeds supplied leads but did not establish complete forward or backward coverage. Treat counts as counts of records collected, rather than estimates of the size or composition of the field.

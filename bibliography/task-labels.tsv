@@ -27,3 +27,4 @@ papers/hypotheses.md	study design	automation	research assistant	Researchers sele
 papers/reproduce.md	computational reproduction	automation	research assistant	Researchers select target results and establish reference outputs	published result reproduction
 papers/adaptive-testing.md	simulation	automation	synthetic participant	Researchers choose historical learner records and comparison strategies	model or rule-based baseline
 papers/tool-diffusion.md	simulation	automation	synthetic participant	Researchers define agencies, conditions and prespecified reuse measures	controlled simulation comparison
+papers/survey-validation.md	evaluation	not applicable (validation companion)	standalone response model	Researchers define prompt contrasts and select individual and distributional metrics	human participant comparison
