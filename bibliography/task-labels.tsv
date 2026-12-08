@@ -28,3 +28,11 @@ papers/reproduce.md	computational reproduction	automation	research assistant	Res
 papers/adaptive-testing.md	simulation	automation	synthetic participant	Researchers choose historical learner records and comparison strategies	model or rule-based baseline
 papers/tool-diffusion.md	simulation	automation	synthetic participant	Researchers define agencies, conditions and prespecified reuse measures	controlled simulation comparison
 papers/survey-validation.md	evaluation	not applicable (validation companion)	standalone response model	Researchers define prompt contrasts and select individual and distributional metrics	human participant comparison
+papers/survey-chatbot-probes.md	interviewing	automation	interviewer	Researchers set the probes and protocol	human participant comparison across chatbot conditions
+papers/ai-coder-consensus.md	qualitative coding	automation	research assistant	Researchers select texts and human reference codebooks	human coder comparison by excerpt and label
+papers/paperrepro.md	computational reproduction	automation	research assistant	Researchers supply packages and target outputs	downstream comparison with human-derived package scores
+papers/paperrepro.md	computational reproducibility assessment	automation	evaluator	Researchers set the scoring rubric and reference labels	human-derived reference score per paper and package
+papers/interview-followup-assistance.md	interviewing	augmentation	research assistant	A researcher selects and delivers suggested probes and the lead sets direction	human judgment by lead interviewers in mock sessions
+papers/rehearsim.md	study design	augmentation	research assistant	Researchers select sources and decide protocol revisions	human judgment and revision artifacts per researcher
+papers/rehearsim.md	simulation	automation	synthetic participant	Researchers select profiles and questions	demonstration with synthetic dialogue
+papers/rehearsim.md	interpretation	augmentation	research assistant	Researchers revise themes and inspect supporting synthetic replies	human judgment using synthetic dialogue
