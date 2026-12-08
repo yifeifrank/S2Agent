@@ -10,6 +10,12 @@ Run discovery weekly. Search from the previous successful search with an overlap
 4. The coordinator independently opens the source at each locator used in the newsletter, checks units and comparison groups, and reconciles discrepancies. A second reader can resolve an ambiguous exhibit. A missing full text remains in the weekly retry queue. A missing supplement is identified by name with the claims it prevents checking.
 5. Generate a 45–70 word introduction and a longer paper page from the verified record. Give the longer brief enough space for the research question, design, results, human decisions, and implications. Link the source and the record. Gather these introductions into the weekly issue. Publish each work once. Recheck membership immediately before creating its paper page. If another run has already added the work, skip it.
 
+## Historical candidates
+
+The [historical bibliography](../bibliography/candidates.tsv) contains discovery records. A candidate can still qualify for its first brief. Check existing paper pages, examples, and issues by work identity before assigning it. During the weekly run, cover new publications first, then advance outstanding historical candidates in a separately labeled retrospective section. Prefer candidates that add an unrepresented task, role, comparator or contrary result. Use the [label guide](../taxonomy.md) for all newly read works.
+
+Look up the work in the [full-text index](../bibliography/full-text.tsv). On the backfill host, the acquisition receipts under `.cache/backfill/` identify local files by checksum. Reuse locally retrieved full text when its identity and version match. Record unsuccessful attempts and the reason for exclusions so later runs can distinguish a temporary access failure from an out-of-scope work. At publication, link the first brief from the candidate index and preserve earlier paper pages. In the issue, distinguish the original publication date from the week a brief first appeared.
+
 ## Using the shared acquisition code
 
 The adapter imports the existing implementation from the political_experiment_evidence checkout. Set `LITERATURE_BACKEND` if that checkout is elsewhere. Run the following from S2Agent. The second command takes an ID returned by the first. Each invocation prints its own session directory, which contains the acquisition receipts and article workspace.

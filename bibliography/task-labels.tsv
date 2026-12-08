@@ -1,0 +1,29 @@
+paper_page	task	division_of_labor	agent_role	human_decision	evaluation_evidence
+papers/chalet.md	deductive coding	automation	research assistant	Researchers set the codebook and prompts	human coder comparison
+papers/chalet.md	interpretation	augmentation	research assistant	Researchers investigate disagreements and decide which concepts to retain	human coder comparison
+papers/collabcoder.md	qualitative coding	augmentation	research assistant	Coders select and revise suggestions and negotiate a shared coding scheme	human judgment
+papers/compare.md	interviewing	automation	interviewer	Researchers specify the guide and probing rules	human participant comparison
+papers/interflow.md	interviewing	augmentation	research assistant	The interviewer chooses when and how to follow up	human judgment
+papers/park.md	simulation	automation	synthetic participant	Researchers select self-report inputs and held-out outcomes	human participant comparison
+papers/political.md	measurement	augmentation	research assistant	Researchers inspect bill matches and adjust thresholds	demonstration
+papers/econagent.md	simulation	automation	synthetic participant	Researchers specify economic rules and comparison models	model or rule-based baseline
+papers/concordia.md	simulation	automation	environment controller	Researchers configure how the game master resolves events	demonstration
+papers/sotopia.md	evaluation	automation	evaluator	Researchers specify rating dimensions and compare scores with human ratings	human judgment
+papers/smallville.md	simulation	automation	synthetic participant	Researchers configure the setting and elicit judgments of believability	human judgment
+papers/replication.md	computational reproducibility assessment	automation	evaluator	Researchers supply the findings and labels derived from reproduction reports	human judgment
+papers/interviews.md	interviewing	automation	interviewer	Researchers specify the topic and interview outline	human judgment
+papers/fieldexperiment.md	simulation	automation	synthetic participant	Experimenters specify the framing, partner and order of moves	human participant comparison
+papers/deliberation.md	intervention delivery	augmentation	intervention provider	Group members critique and rank candidate statements	human judgment
+papers/political.md	analysis	automation	research assistant	Researchers select the congressional sessions and interpret the gridlock measure	demonstration
+papers/empirical.md	study design	augmentation	research assistant	Researchers select the economic question to pursue	demonstration
+papers/sresearch.md	simulation	automation	synthetic participant	Researchers specify a question and can intervene in the simulated experiment	theoretical prediction
+papers/trust.md	simulation	automation	synthetic participant	Researchers choose games and human benchmarks	human participant comparison
+papers/networks.md	simulation	automation	synthetic participant	Researchers set network structure and decision protocol	human participant comparison
+papers/society.md	simulation	automation	environment controller	Researchers specify the environment and mechanisms	observed aggregate data
+papers/classroom.md	intervention delivery	automation	intervention provider	Instructors supply course materials and researchers vary access to classmates	human participant comparison
+papers/breakdowns.md	interviewing	automation	interviewer	Researchers supply interview topics and analyze participants' accounts	human judgment
+papers/peer-debriefing.md	qualitative coding	automation	evaluator	Researchers select reviewer perspectives and compare machine coding with human reference codes	human coder comparison
+papers/hypotheses.md	study design	automation	research assistant	Researchers select evaluation tasks and a proposed intervention for the field experiment	model or rule-based baseline
+papers/reproduce.md	computational reproduction	automation	research assistant	Researchers select target results and establish reference outputs	published result reproduction
+papers/adaptive-testing.md	simulation	automation	synthetic participant	Researchers choose historical learner records and comparison strategies	model or rule-based baseline
+papers/tool-diffusion.md	simulation	automation	synthetic participant	Researchers define agencies, conditions and prespecified reuse measures	controlled simulation comparison

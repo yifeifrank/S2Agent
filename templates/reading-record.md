@@ -24,6 +24,8 @@ Describe data or participants, sampling, unit of analysis, intervention, outcome
 | Task | Agent action | Human decision | Automation or augmentation | Locator |
 |---|---|---|---|---|
 
+Refer to the [label guide](../taxonomy.md). Identify the agent role for each task, who supplied the observations, whether the unit is a person, group, text or estimate, and the comparison underlying each reported finding.
+
 ## Findings
 
 | Finding | Comparison, units, denominator and uncertainty where reported | Source locator | Verification |
