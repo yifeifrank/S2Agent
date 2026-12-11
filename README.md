@@ -2,7 +2,7 @@
 
 A weekly reading list for social scientists who want to know **what an AI agent actually did, which decisions people made, and how the authors checked the result**.
 
-**[Read the launch issue](weekly/2026-W50.md)** · [Browse paper briefs](papers/) · [Explore the historical bibliography](bibliography/candidates.tsv) · [Retrieved full texts](bibliography/full-text.tsv) · [Download BibTeX](bibliography/bibliography.bib)
+**[Read the launch issue](weekly/2026-W50.md)** · [Browse the paper catalog](bibliography/README.md) · [All research briefs](bibliography/README.md#research-briefs) · [Retrieved full texts](bibliography/full-text.tsv) · [Download BibTeX](bibliography/bibliography.bib)
 
 Start with the launch issue for studies of interviewing, qualitative analysis, political measurement, economic and social simulation, and research reproducibility. Each featured study has an AI-written introduction and a longer brief with methods, findings, limitations, and locations in the original paper.
 

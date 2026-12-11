@@ -27,6 +27,6 @@ python3 scripts/wos.py --term "generative agents" --any "social simulation" --pa
 
 ## Weekly publication
 
-Save verified pages under `papers/` and the issue under `weekly/YYYY-Www.md`. Link the latest issue and paper archive from the README. On a same-week rerun, append only newly admitted works. Preserve existing paper pages and newsletter entries. Preserve outstanding access failures for retry and report provider failures separately from zero eligible papers. Commit and push the reader-facing changes to the S2Agent repository. If a push fails, retain the local commit for retry.
+Save verified pages under `papers/` and the issue under `weekly/YYYY-Www.md`. Link the latest issue and paper archive from the README. On a same-week rerun, append only newly admitted works. Preserve existing paper pages and newsletter entries. Preserve outstanding access failures for retry and report provider failures separately from zero eligible papers. After updating the bibliography tables, run `python3 scripts/render_catalog.py` from the repository root to refresh the Markdown paper catalog. Commit and push the reader-facing changes to the S2Agent repository. If a push fails, retain the local commit for retry.
 
 The scheduled runner needs access to a runtime that can launch Terra workers. A cron trigger can start the coordinator. A shell-only job needs a separate agent integration to delegate the reading.
