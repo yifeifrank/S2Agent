@@ -8,7 +8,30 @@ At the start of a run, synchronize the checkout with the published main branch u
    - For an arXiv or web hit, verify the exact work and retrieve the versioned HTML/PDF or author manuscript. A matching WoS record can also be used. Verify identity and version before substituting a source. Locate linked supplementary material, and record which version each file supports. Save source URLs, access outcomes and local checksums. Use the same fallback routes if WoS retrieval fails.
 3. Give the reader this assignment: Read the full main text in order. Inspect relevant figures, tables, notes and supplementary methods. For scanned or image-only evidence, inspect the rendered page. Complete the template. Cite a section, figure, table or printed page for every empirical claim. Record exclusions and denominators. Explain who made each consequential research decision. Mark unresolved details explicitly. Return the record and coverage status to the coordinator.
 4. The coordinator independently opens the source at each locator used in the newsletter, checks units and comparison groups, and reconciles discrepancies. A second reader can resolve an ambiguous exhibit. A missing full text remains in the weekly retry queue. A missing supplement is identified by name with the claims it prevents checking.
-5. Generate a 45–70 word introduction and a longer paper page from the verified record. Give the longer brief enough space for the research question, design, results, human decisions, and implications. Link the source and the record. Gather these introductions into the weekly issue. Publish each work once. Recheck membership immediately before creating its paper page. If another run has already added the work, skip it.
+5. Write a two-sentence description for the weekly issue and a longer paper page from the verified record. Give the longer brief enough space for the research question, design, results, human decisions, and implications. Link the source and the record. Format each issue entry as shown below. Publish each work once. Recheck membership immediately before creating its paper page. If another run has already added the work, skip it.
+
+## Weekly issue entry
+
+Use the full title as the link to the HTML or PDF of the edition the reader checked. List every author in source order. Link the named journal, conference proceedings, working-paper series (such as NBER or CEPR), or preprint server and give the publication or posting date. If the title opens an arXiv preprint and a conference or journal version is confirmed, identify both. Link the repository’s longer brief separately.
+
+Keep exactly two short sentences visible. The first says what the researchers did, naming the participants, data or comparison when it matters. The second gives the clearest supported finding, or the scope of the demonstration when no outcome was tested. Put the authors’ abstract from the linked edition in a collapsed disclosure. Preserve its wording and check PDF line breaks against the original. If the source supplies no abstract, state that in the disclosure and link to the source.
+
+```markdown
+### [Full article title](FULL_TEXT_URL)
+
+First Author, Second Author
+
+[Publication or series · date](SOURCE_RECORD_URL) · [Paper brief](../papers/PAPER.md)
+
+Sentence about what the researchers did. Sentence about what they found or demonstrated.
+
+<details>
+<summary>Show abstract</summary>
+
+Authors’ abstract from the linked edition.
+
+</details>
+```
 
 ## Historical candidates
 

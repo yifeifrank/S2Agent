@@ -2,7 +2,7 @@
 
 | Source and provenance | Value |
 |---|---|
-| Authors, venue or series, date | |
+| All authors in source order, named venue or series, publication or posting date and source record URL | |
 | Stable work ID and related versions | |
 | Discovery source, search receipt and assignment ID | |
 | Acquisition method, receipt and fallback attempts | |
@@ -37,4 +37,4 @@ Record limitations and negative or mixed findings. Identify exclusions, sensitiv
 
 ## Newsletter material
 
-Write a 45–70 word introduction. For the longer brief, explain how the design supports each takeaway and where the evidence stops. Link the exact source version and name the main task, role and field.
+Record the authors’ abstract from the exact edition read and its source URL. Write a two-sentence description for the weekly issue following the [issue format](../workflow/weekly-reading.md#weekly-issue-entry). For the longer brief, explain how the design supports each takeaway and where the evidence stops. Link the exact source version and name the main task, role and field.
