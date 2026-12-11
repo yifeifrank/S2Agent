@@ -1,23 +1,19 @@
 # Awesome Agents for Social Science
 
-A weekly reading list for social scientists who want to know **what an AI agent actually did, which decisions people made, and how the authors checked the result**.
+A weekly reading list about how social scientists use AI agents. The briefs explain what the agent did, which decisions stayed with people, and how the researchers checked the result.
 
-**[Read the launch issue](weekly/2026-W50.md)** · [Browse the paper catalog](bibliography/README.md) · [All research briefs](bibliography/README.md#research-briefs) · [Retrieved full texts](bibliography/full-text.tsv) · [Download BibTeX](bibliography/bibliography.bib)
+**[Read the latest issue](weekly/2026-W50.md)** · [Browse the paper catalog](bibliography/README.md) · [Download BibTeX](bibliography/bibliography.bib)
 
-Start with the launch issue for studies of interviewing, qualitative analysis, political measurement, economic and social simulation, and research reproducibility. Each featured study has an AI-written introduction and a longer brief with methods, findings, limitations, and locations in the original paper.
+## Start with a question
 
-The historical bibliography also includes candidates awaiting full-paper review. Its status column distinguishes discovery from a published brief. The [search note](bibliography/coverage.md) explains how the collection was assembled and where coverage is limited.
+- **Who asks the follow-up question?** In [Can AI Interview?](papers/compare.md), students took part in text interviews led by an AI or a person using the same guide. In [InterFlow](papers/interflow.md), a human led the interview and decided whether to use the AI’s suggestions.
+- **What can researchers learn when coders disagree?** [CHALET](papers/chalet.md) uses disagreements between people and a model to find passages worth rereading. [AI coder consensus](papers/ai-coder-consensus.md) examines whether models that agree with each other also agree with human coders.
+- **How do you measure congressional gridlock?** [CongressRA](papers/political.md) connects issues in the news to legislative records. Researchers review the bill matches that determine the final measure.
+- **What makes a simulated respondent convincing?** [Agents grounded in self-reports](papers/park.md) are evaluated against the same people’s later answers. A [survey simulation study](papers/survey-validation.md) shows how a change that improves individual predictions can move the overall distribution further from the observed survey.
+- **Can an agent reproduce a published finding?** One study asks agents to [recover specific results from code and data](papers/reproduce.md). Another tests whether agents can [assess the reproducibility of a whole research package](papers/replication.md).
 
-## Browse by how the research was done
+## How to read the labels
 
-| Research question | Start here |
-|---|---|
-| Who decides what to ask in an interview? | [AI-led versus human-led interviews](papers/compare.md) · [InterFlow’s assistance for a human interviewer](papers/interflow.md) |
-| How can a research team use disagreements about qualitative codes? | [CollabCoder](papers/collabcoder.md) · [CHALET](papers/chalet.md) |
-| How does an agent turn legislative records into a political measure? | [CongressRA and congressional gridlock](papers/political.md) |
-| What connects simulated behavior to evidence about people? | [Individual agents grounded in self-reports](papers/park.md) · [Households in a simulated economy](papers/econagent.md) |
-| Can an agent assess computational reproducibility? | [REPRO-Bench](papers/replication.md) |
+**Automation** means an agent carries out a research task, such as conducting an interview. **Augmentation** means a person uses the agent’s input to make decisions during that task, such as choosing a follow-up question. A paper can use both approaches at different stages. [Explore the label guide](taxonomy.md).
 
-The [taxonomy](taxonomy.md) assigns **automation** or **augmentation** to a named task. Agent role and evaluation evidence are separate labels. An AI interviewer collecting human responses and a simulated respondent generating answers can both automate a task, while producing very different kinds of data.
-
-[Weekly search and reading workflow](workflow/weekly-reading.md) · [Reading record template](templates/reading-record.md) · [Original sample brief](examples/manning-zhu-horton.md)
+The newsletter and paper briefs are AI-written. Each brief links to the original study and points readers to the evidence behind its findings and limitations.
