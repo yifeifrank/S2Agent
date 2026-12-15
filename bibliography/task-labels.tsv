@@ -45,3 +45,6 @@ papers/arxiv-2511.04500.md	simulation	automation	synthetic participant	Researche
 papers/arxiv-2612.22732.md	interviewing	automation	interviewer	Anthropic set the interview protocol, and Smirnov selected the subset and compared its responses	observed human interviews and descriptive subgroup comparison
 papers/arxiv-2612.21973.md	social impact assessment	automation	research assistant	Researchers chose the systems, criteria and comparison methods	human judgment and model baseline
 papers/arxiv-2612.21536.md	simulation and evaluation	automation	synthetic participant	Researchers defined scenarios, assigned goals and specified scoring	controlled simulation comparison
+papers/arxiv-2612.22068.md	empirical modeling	automation	research assistant	Researchers selected financial tasks and froze submissions before testing on later months	held-out market data and conventional model comparisons
+papers/arxiv-2612.21786.md	coordination experiment	automation	synthetic participant	Researchers varied which scheduling costs agents could report and how to penalize missed meetings	controlled simulation comparison
+papers/arxiv-2612.16747.md	simulation	automation	synthetic participant	Researchers selected users and revealed actual comments after each prediction	observed individual behavior and model comparison

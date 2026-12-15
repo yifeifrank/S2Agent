@@ -1,6 +1,6 @@
 # Paper catalog
 
-The search catalog contains **459 works**. Read a research brief for 40 papers or browse the 419 candidates awaiting review. Each title links to its source record. Full-text links identify copies retrieved for this collection.
+The search catalog contains **462 works**. Read a research brief for 43 papers or browse the 419 candidates awaiting review. Each title links to its source record. Full-text links identify copies retrieved for this collection.
 
 [Research briefs](#research-briefs) · [Candidates](#candidates) · [BibTeX](bibliography.bib) · [Discovery sources](candidates.tsv) · [Search coverage](coverage.md)
 
@@ -9,6 +9,7 @@ The search catalog contains **459 works**. Read a research brief for 40 papers o
 | Paper | Research task and division of labor | Reading |
 |---|---|---|
 | [Accelerating Social Science Research via Agentic Hypothesization and Experimentation](https://arxiv.org/abs/2602.07983) | study design (automation) | [Brief](../papers/hypotheses.md) · [Full text](https://arxiv.org/pdf/2602.07983) |
+| [Adaptive Digital Twins of Social Media Users: A Reflective LLM Framework for Long-Horizon Behavior Modeling](https://arxiv.org/abs/2612.16747) | simulation (automation) | [Brief](../papers/arxiv-2612.16747.md) · [Full text](https://arxiv.org/pdf/2612.16747v1) |
 | [Agent-as-Peer-Debriefer: A Multi-Agent Framework with Perspective-Based Refinement for Qualitative Analysis](https://arxiv.org/abs/2605.24600) | qualitative coding (automation) | [Brief](../papers/peer-debriefing.md) · [Full text](https://arxiv.org/pdf/2605.24600v1) |
 | [Agent-Enhanced Large Language Models for Researching Political Institutions](https://arxiv.org/abs/2503.13524) | measurement (augmentation), analysis (automation) | [Brief](../papers/political.md) · [Full text](https://arxiv.org/html/2503.13524v1) |
 | [AgentCAT: Simulating Computerized Adaptive Testing via Multi-Agent Large Language Models](https://arxiv.org/abs/2606.21832) | simulation (automation) | [Brief](../papers/adaptive-testing.md) · [Full text](https://arxiv.org/html/2606.21832v1) |
@@ -40,6 +41,7 @@ The search catalog contains **459 works**. Read a research brief for 40 papers o
 | [PaperRepro: Automated Computational Reproducibility Assessment for Social Science Papers](https://arxiv.org/abs/2603.00058) | computational reproduction (automation), computational reproducibility assessment (automation) | [Brief](../papers/paperrepro.md) · [Full text](https://arxiv.org/html/2603.00058v1) |
 | [Personalizing Synthetic Respondents through External Matching: Evidence from Cross-Topic Response Generation](https://arxiv.org/abs/2612.16281) | simulation (automation) | [Brief](../papers/arxiv-2612.16281.md) · [Full text](https://arxiv.org/pdf/2612.16281v1) |
 | [Prompt changes that raise individual-level agreement in language model survey simulations can worsen distributional fit](https://arxiv.org/abs/2611.38418) | evaluation (not applicable (validation companion)) | [Brief](../papers/survey-validation.md) · [Full text](https://arxiv.org/html/2611.38418v1) |
+| [QuantModelBench: Can AI Agents Build Financial Models That Generalize?](https://arxiv.org/abs/2612.22068) | empirical modeling (automation) | [Brief](../papers/arxiv-2612.22068.md) · [Full text](https://arxiv.org/pdf/2612.22068v1) |
 | [REPRO-Bench: Can Agentic AI Systems Assess the Reproducibility of Social Science Research?](https://doi.org/10.18653/v1/2025.findings-acl.1210) | computational reproducibility assessment (automation) | [Brief](../papers/replication.md) · [Full text](https://aclanthology.org/2025.findings-acl.1210.pdf) |
 | [SCOPE: LLM-Driven Scenario Simulation for AI Impact Assessment](https://arxiv.org/abs/2612.21973) | social impact assessment (automation) | [Brief](../papers/arxiv-2612.21973.md) · [Full text](https://arxiv.org/pdf/2612.21973v1) |
 | [Simulating Classroom Education with LLM-Empowered Agents](https://doi.org/10.18653/v1/2025.naacl-long.520) | intervention delivery (automation) | [Brief](../papers/classroom.md) · [Full text](https://arxiv.org/pdf/2406.19226v2) |
@@ -47,6 +49,7 @@ The search catalog contains **459 works**. Read a research brief for 40 papers o
 | [Static network structure cannot stabilize cooperation among Large Language Model agents](https://arxiv.org/abs/2411.10294) | simulation (automation) | [Brief](../papers/networks.md) · [Full text](https://arxiv.org/pdf/2411.10294) |
 | [Structural Macroeconomics with AI Agents](https://arxiv.org/abs/2612.14106) | simulation (automation) | [Brief](../papers/arxiv-2612.14106.md) · [Full text](https://arxiv.org/pdf/2612.14106v1) |
 | [What Do Daily AI Users Want? Wider Use and Human Control in Anthropic's Global Interviews](https://arxiv.org/abs/2612.22732) | interviewing (automation) | [Brief](../papers/arxiv-2612.22732.md) · [Full text](https://arxiv.org/pdf/2612.22732v1) |
+| [What Should Agents Disclose? A Controlled Study of Cost-Aware Multi-Agent LLM Coordination](https://arxiv.org/abs/2612.21786) | coordination experiment (automation) | [Brief](../papers/arxiv-2612.21786.md) · [Full text](https://arxiv.org/pdf/2612.21786v1) |
 | [When the Interviewer Is a Bot: Behavior, Breakdowns, and Trust in MLLM-Led Interviews](https://arxiv.org/abs/2608.10412) | interviewing (automation) | [Brief](../papers/breakdowns.md) · [Full text](https://arxiv.org/pdf/2608.10412v1) |
 
 ## Candidates
