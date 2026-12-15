@@ -2,7 +2,7 @@
 
 A weekly reading list about how social scientists use AI agents. The briefs explain what the agent did, which decisions stayed with people, and how the researchers checked the result.
 
-**[Read the latest issue](weekly/2026-W50.md)** · [Browse the paper catalog](bibliography/README.md) · [Download BibTeX](bibliography/bibliography.bib)
+**[Read the latest issue · 14–20 December 2026](weekly/2026-W51.md)** · [Launch issue](weekly/2026-W50.md) · [Browse the paper catalog](bibliography/README.md) · [Download BibTeX](bibliography/bibliography.bib)
 
 ## Start with a question
 

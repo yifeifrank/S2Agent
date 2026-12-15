@@ -36,3 +36,9 @@ papers/interview-followup-assistance.md	interviewing	augmentation	research assis
 papers/rehearsim.md	study design	augmentation	research assistant	Researchers select sources and decide protocol revisions	human judgment and revision artifacts per researcher
 papers/rehearsim.md	simulation	automation	synthetic participant	Researchers select profiles and questions	demonstration with synthetic dialogue
 papers/rehearsim.md	interpretation	augmentation	research assistant	Researchers revise themes and inspect supporting synthetic replies	human judgment using synthetic dialogue
+papers/arxiv-2612.19378.md	qualitative coding	automation	research assistant	Researchers chose the codes and compared disagreement with published reliability estimates	human inter-rater reliability
+papers/arxiv-2612.19378.md	codebook revision	automation	research assistant	Researchers set the revision signals and round limit	agreement with original human labels
+papers/arxiv-2612.16281.md	simulation	automation	synthetic participant	Researchers chose the clues, matching distance and aggregation rule	held-out survey answers
+papers/arxiv-2612.12613.md	simulation	automation	synthetic participant	Researchers split discussion groups and chose which messages each agent could see	observed final private opinions
+papers/arxiv-2612.14106.md	simulation	automation	synthetic participant	Researchers set the economic environment and estimated household parameters	observed spending and rational-expectations benchmark
+papers/arxiv-2511.04500.md	simulation	automation	synthetic participant	Researchers chose payoff matrices and refined prompts on part of the grid	observed cooperation rates and Nash predictions
