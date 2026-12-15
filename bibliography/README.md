@@ -1,6 +1,6 @@
 # Paper catalog
 
-The search catalog contains **456 works**. Read a research brief for 37 papers or browse the 419 candidates awaiting review. Each title links to its source record. Full-text links identify copies retrieved for this collection.
+The search catalog contains **459 works**. Read a research brief for 40 papers or browse the 419 candidates awaiting review. Each title links to its source record. Full-text links identify copies retrieved for this collection.
 
 [Research briefs](#research-briefs) · [Candidates](#candidates) · [BibTeX](bibliography.bib) · [Discovery sources](candidates.tsv) · [Search coverage](coverage.md)
 
@@ -22,6 +22,7 @@ The search catalog contains **456 works**. Read a research brief for 37 papers o
 | [CollabCoder: A GPT-Powered Workflow for Collaborative Qualitative Analysis](https://arxiv.org/abs/2304.07366) | qualitative coding (augmentation) | [Brief](../papers/collabcoder.md) · [Full text](https://arxiv.org/html/2304.07366v1) |
 | [Conversations at Scale: Robust AI-led Interviews with a Simple Open-Source Platform](https://cepr.org/publications/dp19705) | interviewing (automation) | [Brief](../papers/interviews.md) · [Full text](https://events.bse.eu/live/files/5703-geieckejaravel2024pdf) |
 | [EconAgent: Large Language Model-Empowered Agents for Simulating Macroeconomic Activities](https://arxiv.org/abs/2310.10436) | simulation (automation) | [Brief](../papers/econagent.md) · [Full text](https://arxiv.org/pdf/2310.10436) |
+| [ENCOUNTER: Simulating Situated Social Interaction for VLM Agents](https://arxiv.org/abs/2612.21536) | simulation and evaluation (automation) | [Brief](../papers/arxiv-2612.21536.md) · [Full text](https://arxiv.org/pdf/2612.21536v1) |
 | [Explicit Interaction Does Not Automatically Provide Predictive Value in LLM-Agent Social Simulation](https://arxiv.org/abs/2612.12613) | simulation (automation) | [Brief](../papers/arxiv-2612.12613.md) · [Full text](https://arxiv.org/pdf/2612.12613v1) |
 | [Exploring the Human-LLM Synergy in Advancing Theory-driven Qualitative Analysis](https://doi.org/10.1145/3778354) | deductive coding (automation), interpretation (augmentation) | [Brief](../papers/chalet.md) · [Full text](https://arxiv.org/pdf/2405.05758v1) |
 | [Generative agent-based modeling with actions grounded in physical, social, or digital space using Concordia](https://arxiv.org/abs/2312.03664) | simulation (automation) | [Brief](../papers/concordia.md) · [Full text](https://arxiv.org/html/2312.03664v1) |
@@ -40,10 +41,12 @@ The search catalog contains **456 works**. Read a research brief for 37 papers o
 | [Personalizing Synthetic Respondents through External Matching: Evidence from Cross-Topic Response Generation](https://arxiv.org/abs/2612.16281) | simulation (automation) | [Brief](../papers/arxiv-2612.16281.md) · [Full text](https://arxiv.org/pdf/2612.16281v1) |
 | [Prompt changes that raise individual-level agreement in language model survey simulations can worsen distributional fit](https://arxiv.org/abs/2611.38418) | evaluation (not applicable (validation companion)) | [Brief](../papers/survey-validation.md) · [Full text](https://arxiv.org/html/2611.38418v1) |
 | [REPRO-Bench: Can Agentic AI Systems Assess the Reproducibility of Social Science Research?](https://doi.org/10.18653/v1/2025.findings-acl.1210) | computational reproducibility assessment (automation) | [Brief](../papers/replication.md) · [Full text](https://aclanthology.org/2025.findings-acl.1210.pdf) |
+| [SCOPE: LLM-Driven Scenario Simulation for AI Impact Assessment](https://arxiv.org/abs/2612.21973) | social impact assessment (automation) | [Brief](../papers/arxiv-2612.21973.md) · [Full text](https://arxiv.org/pdf/2612.21973v1) |
 | [Simulating Classroom Education with LLM-Empowered Agents](https://doi.org/10.18653/v1/2025.naacl-long.520) | intervention delivery (automation) | [Brief](../papers/classroom.md) · [Full text](https://arxiv.org/pdf/2406.19226v2) |
 | [SOTOPIA: Interactive Evaluation for Social Intelligence in Language Agents](https://arxiv.org/abs/2310.11667) | evaluation (automation) | [Brief](../papers/sotopia.md) · [Full text](https://arxiv.org/html/2310.11667v1) |
 | [Static network structure cannot stabilize cooperation among Large Language Model agents](https://arxiv.org/abs/2411.10294) | simulation (automation) | [Brief](../papers/networks.md) · [Full text](https://arxiv.org/pdf/2411.10294) |
 | [Structural Macroeconomics with AI Agents](https://arxiv.org/abs/2612.14106) | simulation (automation) | [Brief](../papers/arxiv-2612.14106.md) · [Full text](https://arxiv.org/pdf/2612.14106v1) |
+| [What Do Daily AI Users Want? Wider Use and Human Control in Anthropic's Global Interviews](https://arxiv.org/abs/2612.22732) | interviewing (automation) | [Brief](../papers/arxiv-2612.22732.md) · [Full text](https://arxiv.org/pdf/2612.22732v1) |
 | [When the Interviewer Is a Bot: Behavior, Breakdowns, and Trust in MLLM-Led Interviews](https://arxiv.org/abs/2608.10412) | interviewing (automation) | [Brief](../papers/breakdowns.md) · [Full text](https://arxiv.org/pdf/2608.10412v1) |
 
 ## Candidates

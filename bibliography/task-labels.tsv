@@ -42,3 +42,6 @@ papers/arxiv-2612.16281.md	simulation	automation	synthetic participant	Researche
 papers/arxiv-2612.12613.md	simulation	automation	synthetic participant	Researchers split discussion groups and chose which messages each agent could see	observed final private opinions
 papers/arxiv-2612.14106.md	simulation	automation	synthetic participant	Researchers set the economic environment and estimated household parameters	observed spending and rational-expectations benchmark
 papers/arxiv-2511.04500.md	simulation	automation	synthetic participant	Researchers chose payoff matrices and refined prompts on part of the grid	observed cooperation rates and Nash predictions
+papers/arxiv-2612.22732.md	interviewing	automation	interviewer	Anthropic set the interview protocol, and Smirnov selected the subset and compared its responses	observed human interviews and descriptive subgroup comparison
+papers/arxiv-2612.21973.md	social impact assessment	automation	research assistant	Researchers chose the systems, criteria and comparison methods	human judgment and model baseline
+papers/arxiv-2612.21536.md	simulation and evaluation	automation	synthetic participant	Researchers defined scenarios, assigned goals and specified scoring	controlled simulation comparison
