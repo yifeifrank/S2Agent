@@ -48,3 +48,5 @@ papers/arxiv-2612.21536.md	simulation and evaluation	automation	synthetic partic
 papers/arxiv-2612.22068.md	empirical modeling	automation	research assistant	Researchers selected financial tasks and froze submissions before testing on later months	held-out market data and conventional model comparisons
 papers/arxiv-2612.21786.md	coordination experiment	automation	synthetic participant	Researchers varied which scheduling costs agents could report and how to penalize missed meetings	controlled simulation comparison
 papers/arxiv-2612.16747.md	simulation	automation	synthetic participant	Researchers selected users and revealed actual comments after each prediction	observed individual behavior and model comparison
+papers/arxiv-2612.26238.md	simulation	automation	synthetic participant	Researchers selected 22 variables and compared weighted response shares	observed aggregate data
+papers/arxiv-2502.17773.md	simulation	automation	synthetic participant	Researchers calibrated simulation sample sizes using human answers to other questions	held-out survey and student responses

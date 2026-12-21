@@ -200,7 +200,7 @@ How AI Coders Discuss, Disagree, and Reach Consensus: Challenges and Opportuniti
 How AI Prompts Can Teach Us About the Structure of Human Behavior	https://arxiv.org/abs/2608.18265	https://arxiv.org/abs/2608.18265	candidate	
 How do Role Models Shape Collective Morality? Exemplar-Driven Moral Learning in Multi-Agent Simulation	https://arxiv.org/abs/2603.13876	https://github.com/Persdre/awesome-llm-human-simulation	candidate	
 How Far are LLMs from Being Our Digital Twins? A Benchmark for Persona-Based Behavior Chain Simulation	https://arxiv.org/abs/2502.14642	https://github.com/FudanDISC/SocialAgent	candidate	
-How Many Human Survey Respondents is a Large Language Model Worth? An Uncertainty Quantification Perspective	https://arxiv.org/abs/2502.17773	https://github.com/Persdre/awesome-llm-human-simulation	candidate	
+How Many Human Survey Respondents is a Large Language Model Worth? An Uncertainty Quantification Perspective	https://arxiv.org/abs/2502.17773	https://github.com/Persdre/awesome-llm-human-simulation	paper_page	papers/arxiv-2502.17773.md
 How Well Can LLMs Negotiate? NegotiationArena Platform and Analysis	https://arxiv.org/abs/2402.05863	https://github.com/sotopia-lab/awesome-social-agents	candidate	
 HugAgent: Evaluating LLMs in Simulating Human-Like Individual Reasoning on Open-Ended Tasks	https://arxiv.org/abs/2510.15144	https://github.com/Wanying-He/awesome-llm-social-simulation	candidate	
 Human-level play in the game of Diplomacy by combining language models with strategic reasoning	https://doi.org/10.1126/science.ade9097	https://github.com/sotopia-lab/awesome-social-agents	candidate	
@@ -461,3 +461,4 @@ ENCOUNTER: Simulating Situated Social Interaction for VLM Agents	https://arxiv.o
 QuantModelBench: Can AI Agents Build Financial Models That Generalize?	https://arxiv.org/abs/2612.22068	https://arxiv.org/abs/2612.22068v1	paper_page	papers/arxiv-2612.22068.md
 What Should Agents Disclose? A Controlled Study of Cost-Aware Multi-Agent LLM Coordination	https://arxiv.org/abs/2612.21786	https://arxiv.org/abs/2612.21786v1	paper_page	papers/arxiv-2612.21786.md
 Adaptive Digital Twins of Social Media Users: A Reflective LLM Framework for Long-Horizon Behavior Modeling	https://arxiv.org/abs/2612.16747	https://arxiv.org/abs/2612.16747v1	paper_page	papers/arxiv-2612.16747.md
+Predicting a National Survey Without Its Data: Univariate Fidelity of DeepMimic Synthetic Sociology against the Spanish CIS Consumer Confidence Survey (July 2026)	https://arxiv.org/abs/2612.26238	https://arxiv.org/abs/2612.26238	paper_page	papers/arxiv-2612.26238.md

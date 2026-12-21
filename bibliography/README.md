@@ -1,6 +1,6 @@
 # Paper catalog
 
-The search catalog contains **462 works**. Read a research brief for 43 papers or browse the 419 candidates awaiting review. Each title links to its source record. Full-text links identify copies retrieved for this collection.
+The search catalog contains **463 works**. Read a research brief for 45 papers or browse the 418 candidates awaiting review. Each title links to its source record. Full-text links identify copies retrieved for this collection.
 
 [Research briefs](#research-briefs) · [Candidates](#candidates) · [BibTeX](bibliography.bib) · [Discovery sources](candidates.tsv) · [Search coverage](coverage.md)
 
@@ -31,6 +31,7 @@ The search catalog contains **462 works**. Read a research brief for 43 papers o
 | [Harnessing the Power of AI in Qualitative Research: Role Assignment, Engagement, and User Perceptions of AI-Generated Follow-Up Questions in Semi-Structured Interviews](https://arxiv.org/abs/2509.12709) | interviewing (augmentation) | [Brief](../papers/interview-followup-assistance.md) · [Full text](https://arxiv.org/pdf/2509.12709v1) |
 | [HLER: Human-in-the-Loop Economic Research via Multi-Agent Pipelines for Empirical Discovery](https://arxiv.org/abs/2603.07444) | study design (augmentation) | [Brief](../papers/empirical.md) · [Full text](https://arxiv.org/pdf/2603.07444v1) |
 | [How AI Coders Discuss, Disagree, and Reach Consensus: Challenges and Opportunities for LLM-Based Qualitative Coding](https://arxiv.org/abs/2609.11109) | qualitative coding (automation) | [Brief](../papers/ai-coder-consensus.md) · [Full text](https://arxiv.org/pdf/2609.11109) |
+| [How Many Human Survey Respondents is a Large Language Model Worth? An Uncertainty Quantification Perspective](https://arxiv.org/abs/2502.17773) | simulation (automation) | [Brief](../papers/arxiv-2502.17773.md) · [Full text](https://arxiv.org/pdf/2502.17773v7) |
 | [Inspectable LLM-Simulated Participants for Qualitative Interview Rehearsal](https://arxiv.org/abs/2610.27333) | study design (augmentation), simulation (automation), interpretation (augmentation) | [Brief](../papers/rehearsim.md) · [Full text](https://arxiv.org/pdf/2610.27333) |
 | [Integrating machine behavior into human subject experiments: a user-friendly toolkit and an application to framed prisoner’s dilemmas](https://doi.org/10.1017/eec.2025.10038) | simulation (automation) | [Brief](../papers/fieldexperiment.md) · [Full text](https://www.econ.mpg.de/346272/2024_01online.pdf) |
 | [InterFlow: Designing Unobtrusive AI to Empower Interviewers in Semi-Structured Interviews](https://arxiv.org/abs/2602.06396) | interviewing (augmentation) | [Brief](../papers/interflow.md) · [Full text](https://arxiv.org/pdf/2602.06396v2) |
@@ -40,6 +41,7 @@ The search catalog contains **462 works**. Read a research brief for 43 papers o
 | [LLM Agents Grounded in Self-Reports Enable General-Purpose Simulation of Individuals](https://arxiv.org/abs/2411.10109) | simulation (automation) | [Brief](../papers/park.md) · [Full text](https://arxiv.org/pdf/2411.10109v1) |
 | [PaperRepro: Automated Computational Reproducibility Assessment for Social Science Papers](https://arxiv.org/abs/2603.00058) | computational reproduction (automation), computational reproducibility assessment (automation) | [Brief](../papers/paperrepro.md) · [Full text](https://arxiv.org/html/2603.00058v1) |
 | [Personalizing Synthetic Respondents through External Matching: Evidence from Cross-Topic Response Generation](https://arxiv.org/abs/2612.16281) | simulation (automation) | [Brief](../papers/arxiv-2612.16281.md) · [Full text](https://arxiv.org/pdf/2612.16281v1) |
+| [Predicting a National Survey Without Its Data: Univariate Fidelity of DeepMimic Synthetic Sociology against the Spanish CIS Consumer Confidence Survey (July 2026)](https://arxiv.org/abs/2612.26238) | simulation (automation) | [Brief](../papers/arxiv-2612.26238.md) · [Full text](https://arxiv.org/pdf/2612.26238v1) |
 | [Prompt changes that raise individual-level agreement in language model survey simulations can worsen distributional fit](https://arxiv.org/abs/2611.38418) | evaluation (not applicable (validation companion)) | [Brief](../papers/survey-validation.md) · [Full text](https://arxiv.org/html/2611.38418v1) |
 | [QuantModelBench: Can AI Agents Build Financial Models That Generalize?](https://arxiv.org/abs/2612.22068) | empirical modeling (automation) | [Brief](../papers/arxiv-2612.22068.md) · [Full text](https://arxiv.org/pdf/2612.22068v1) |
 | [REPRO-Bench: Can Agentic AI Systems Assess the Reproducibility of Social Science Research?](https://doi.org/10.18653/v1/2025.findings-acl.1210) | computational reproducibility assessment (automation) | [Brief](../papers/replication.md) · [Full text](https://aclanthology.org/2025.findings-acl.1210.pdf) |
@@ -276,7 +278,6 @@ The search catalog contains **462 works**. Read a research brief for 43 papers o
 | [How AI Prompts Can Teach Us About the Structure of Human Behavior](https://arxiv.org/abs/2608.18265) | [Full text](https://arxiv.org/pdf/2608.18265v1) |
 | [How do Role Models Shape Collective Morality? Exemplar-Driven Moral Learning in Multi-Agent Simulation](https://arxiv.org/abs/2603.13876) | [Full text](https://arxiv.org/html/2603.13876v1) |
 | [How Far are LLMs from Being Our Digital Twins? A Benchmark for Persona-Based Behavior Chain Simulation](https://arxiv.org/abs/2502.14642) | [Full text](https://arxiv.org/html/2502.14642v1) |
-| [How Many Human Survey Respondents is a Large Language Model Worth? An Uncertainty Quantification Perspective](https://arxiv.org/abs/2502.17773) | [Full text](https://arxiv.org/pdf/2502.17773) |
 | [How Well Can LLMs Negotiate? NegotiationArena Platform and Analysis](https://arxiv.org/abs/2402.05863) | [Full text](https://arxiv.org/pdf/2402.05863) |
 | [HugAgent: Evaluating LLMs in Simulating Human-Like Individual Reasoning on Open-Ended Tasks](https://arxiv.org/abs/2510.15144) | [Full text](https://arxiv.org/html/2510.15144v1) |
 | [Human-level play in the game of Diplomacy by combining language models with strategic reasoning](https://doi.org/10.1126/science.ade9097) | — |
